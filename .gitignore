@@ -27,3 +27,6 @@ rustc-ice-*.txt
 .DS_Store
 
 Cargo.lock
+
+# Fetched Figma design data
+.design/

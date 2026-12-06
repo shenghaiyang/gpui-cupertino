@@ -1,9 +1,9 @@
 [workspace]
 resolver = "3"
-members = ["crates/gpui-cupertino"]
+members = ["crates/gpui-cupertino", "crates/gpui-cupertino-gallery"]
 
 [workspace.package]
-version = "0.0.0"
+version = "0.0.1"
 edition = "2024"
 rust-version = "1.100.1"
 authors = ["shenghaiyang"]
@@ -11,5 +11,10 @@ repository = "https://github.com/shenghaiyang/gpui-cupertino"
 readme = "README.md"
 license = "Apache-2.0"
 
-
 [workspace.dependencies]
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+
+[workspace.lints.clippy]
+wildcard_imports = "deny"
+enum_glob_use = "deny"

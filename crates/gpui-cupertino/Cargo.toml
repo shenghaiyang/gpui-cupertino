@@ -10,3 +10,8 @@ license.workspace = true
 description = "A Cupertino Design Library for GPUI, aligned with Apple's Human Interface Guidelines"
 
 [dependencies]
+gpui.workspace = true
+unicode-segmentation = "1"
+
+[lints]
+workspace = true
