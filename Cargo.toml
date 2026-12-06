@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = ["crates/gpui-cupertino"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.100.1"
+authors = ["shenghaiyang"]
+repository = "https://github.com/shenghaiyang/gpui-cupertino"
+readme = "README.md"
+license = "Apache-2.0"
+
+
+[workspace.dependencies]
